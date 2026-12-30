@@ -6,4 +6,3 @@
   "environment": "client",
   "entrypoints": { "client": ["autoanchor.AutoAnchor"] },
   "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
-}
